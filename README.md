@@ -4,8 +4,6 @@ A Power BI dashboard on all 38 MCU films, plus an ML attempt to predict Avengers
 
 ## 1. Power BI dashboard
 
-![Dashboard page 1](images/dashboard_page1.png)
-![Dashboard page 2](images/dashboard_page2.png)
 
 **Headline numbers:** 38 films · ~$35B worldwide · 7.22 average rating · ~$713M average profit · 3.34x average ROI
 
